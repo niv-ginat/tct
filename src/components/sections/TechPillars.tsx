@@ -8,9 +8,9 @@ import GlassCard from "@/components/ui/GlassCard";
 import { techPillars } from "@/data/techPillars";
 
 const pillarImages: Record<string, string> = {
-  identity: "/images/biometrics.jpg",
-  surveillance: "/images/surveillance.jpg",
-  infrastructure: "/images/data-center.jpg",
+  identity: "/tct/images/biometrics.jpg",
+  surveillance: "/tct/images/surveillance.jpg",
+  infrastructure: "/tct/images/data-center.jpg",
 };
 
 const pillarIcons: Record<string, React.ReactNode> = {

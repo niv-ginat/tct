@@ -30,7 +30,7 @@ export default function About() {
             <GlassCard>
               <div className="relative h-48 rounded-xl overflow-hidden mb-6">
                 <Image
-                  src="/images/hero-airport.jpg"
+                  src="/tct/images/hero-airport.jpg"
                   alt="Modern airport terminal"
                   fill
                   className="object-cover"
@@ -59,7 +59,7 @@ export default function About() {
             <GlassCard>
               <div className="relative h-48 rounded-xl overflow-hidden mb-6">
                 <Image
-                  src="/images/africa-aerial.jpg"
+                  src="/tct/images/africa-aerial.jpg"
                   alt="Aerial view of Africa"
                   fill
                   className="object-cover"
