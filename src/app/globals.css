@@ -82,6 +82,41 @@ body {
   background-size: 60px 60px;
 }
 
+/* Logo carousel - infinite scroll */
+@keyframes logo-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.logo-carousel {
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
+}
+.logo-carousel-track {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  width: max-content;
+  animation: logo-scroll 20s linear infinite;
+}
+.logo-carousel-track:hover {
+  animation-play-state: paused;
+}
+
+/* Stat box card */
+.stat-box {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(30, 64, 175, 0.15);
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.stat-box:hover {
+  border-color: rgba(30, 64, 175, 0.3);
+  box-shadow: 0 4px 20px rgba(30, 64, 175, 0.08);
+}
+
 /* Scrollbar */
 ::-webkit-scrollbar { width: 8px; }
 ::-webkit-scrollbar-track { background: #f8fafc; }

@@ -7,6 +7,9 @@ import GlassCard from "@/components/ui/GlassCard";
 import { partners } from "@/data/partners";
 
 export default function Partners() {
+  // Duplicate logos for seamless infinite scroll
+  const carouselLogos = [...partners, ...partners];
+
   return (
     <SectionWrapper id="partners" className="wash-light">
       <motion.div
@@ -29,19 +32,18 @@ export default function Partners() {
           </p>
         </motion.div>
 
-        {/* Logo strip */}
-        <motion.div
-          variants={fadeInUp}
-          className="flex flex-wrap items-center justify-center gap-8 sm:gap-12 mb-16 opacity-70"
-        >
-          {partners.map((partner) => (
-            <img
-              key={partner.name}
-              src={partner.logo}
-              alt={`${partner.name} logo`}
-              className="h-8 sm:h-10 w-auto object-contain"
-            />
-          ))}
+        {/* Logo carousel */}
+        <motion.div variants={fadeInUp} className="logo-carousel mb-16">
+          <div className="logo-carousel-track">
+            {carouselLogos.map((partner, i) => (
+              <img
+                key={`${partner.name}-${i}`}
+                src={partner.logo}
+                alt={`${partner.name} logo`}
+                className="h-8 sm:h-10 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity shrink-0"
+              />
+            ))}
+          </div>
         </motion.div>
 
         <motion.div

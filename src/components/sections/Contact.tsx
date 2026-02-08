@@ -6,13 +6,16 @@ import SectionWrapper from "@/components/layout/SectionWrapper";
 
 export default function Contact() {
   return (
-    <SectionWrapper id="contact" className="wash-light">
+    <SectionWrapper id="contact" className="wash-light relative overflow-hidden">
+      {/* Grid pattern overlay */}
+      <div className="absolute inset-0 grid-pattern pointer-events-none" />
+
       <motion.div
         initial="hidden"
         whileInView="visible"
         viewport={viewportConfig}
         variants={staggerContainer}
-        className="text-center"
+        className="text-center relative z-10"
       >
         <motion.div variants={fadeInUp}>
           <p className="text-sm font-medium tracking-widest uppercase text-blue-600 mb-4">
